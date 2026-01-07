@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MasterNet\\WebApiNet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B30F1D89-892A-4721-A3E2-71864233C02A}|ScholariaCampus\\Scholaria.WebApi\\Scholaria.WebApi.csproj|d:\\masternet\\webapinet\\scholariacampus\\scholaria.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B30F1D89-892A-4721-A3E2-71864233C02A}|ScholariaCampus\\Scholaria.WebApi\\Scholaria.WebApi.csproj|solutionrelative:scholariacampus\\scholaria.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B30F1D89-892A-4721-A3E2-71864233C02A}|ScholariaCampus\\Scholaria.WebApi\\Scholaria.WebApi.csproj|d:\\masternet\\webapinet\\scholariacampus\\scholaria.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B30F1D89-892A-4721-A3E2-71864233C02A}|ScholariaCampus\\Scholaria.WebApi\\Scholaria.WebApi.csproj|solutionrelative:scholariacampus\\scholaria.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B30F1D89-892A-4721-A3E2-71864233C02A}|ScholariaCampus\\Scholaria.WebApi\\Scholaria.WebApi.csproj|d:\\masternet\\webapinet\\scholariacampus\\scholaria.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B30F1D89-892A-4721-A3E2-71864233C02A}|ScholariaCampus\\Scholaria.WebApi\\Scholaria.WebApi.csproj|solutionrelative:scholariacampus\\scholaria.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B30F1D89-892A-4721-A3E2-71864233C02A}|ScholariaCampus\\Scholaria.WebApi\\Scholaria.WebApi.csproj|d:\\masternet\\webapinet\\scholariacampus\\scholaria.webapi\\scholaria.webapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{B30F1D89-892A-4721-A3E2-71864233C02A}|ScholariaCampus\\Scholaria.WebApi\\Scholaria.WebApi.csproj|solutionrelative:scholariacampus\\scholaria.webapi\\scholaria.webapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B30F1D89-892A-4721-A3E2-71864233C02A}|ScholariaCampus\\Scholaria.WebApi\\Scholaria.WebApi.csproj|d:\\masternet\\webapinet\\scholariacampus\\scholaria.webapi\\controllers\\democontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B30F1D89-892A-4721-A3E2-71864233C02A}|ScholariaCampus\\Scholaria.WebApi\\Scholaria.WebApi.csproj|solutionrelative:scholariacampus\\scholaria.webapi\\controllers\\democontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\MasterNet\\WebApiNet\\ScholariaCampus\\Scholaria.WebApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ScholariaCampus\\Scholaria.WebApi\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\MasterNet\\WebApiNet\\ScholariaCampus\\Scholaria.WebApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ScholariaCampus\\Scholaria.WebApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-03T07:12:29.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\MasterNet\\WebApiNet\\ScholariaCampus\\Scholaria.WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "ScholariaCampus\\Scholaria.WebApi\\appsettings.json",
+              "ToolTip": "D:\\MasterNet\\WebApiNet\\ScholariaCampus\\Scholaria.WebApi\\appsettings.json",
+              "RelativeToolTip": "ScholariaCampus\\Scholaria.WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-03T07:11:55.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Scholaria.WebApi.http",
+              "DocumentMoniker": "D:\\MasterNet\\WebApiNet\\ScholariaCampus\\Scholaria.WebApi\\Scholaria.WebApi.http",
+              "RelativeDocumentMoniker": "ScholariaCampus\\Scholaria.WebApi\\Scholaria.WebApi.http",
+              "ToolTip": "D:\\MasterNet\\WebApiNet\\ScholariaCampus\\Scholaria.WebApi\\Scholaria.WebApi.http",
+              "RelativeToolTip": "ScholariaCampus\\Scholaria.WebApi\\Scholaria.WebApi.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-01-03T07:11:33.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DemoController.cs",
+              "DocumentMoniker": "D:\\MasterNet\\WebApiNet\\ScholariaCampus\\Scholaria.WebApi\\Controllers\\DemoController.cs",
+              "RelativeDocumentMoniker": "ScholariaCampus\\Scholaria.WebApi\\Controllers\\DemoController.cs",
+              "ToolTip": "D:\\MasterNet\\WebApiNet\\ScholariaCampus\\Scholaria.WebApi\\Controllers\\DemoController.cs",
+              "RelativeToolTip": "ScholariaCampus\\Scholaria.WebApi\\Controllers\\DemoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T07:09:40.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MasterNet\\WebApiNet\\ScholariaCampus\\Scholaria.WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "ScholariaCampus\\Scholaria.WebApi\\Program.cs",
+              "ToolTip": "D:\\MasterNet\\WebApiNet\\ScholariaCampus\\Scholaria.WebApi\\Program.cs",
+              "RelativeToolTip": "ScholariaCampus\\Scholaria.WebApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T07:07:43.954Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
