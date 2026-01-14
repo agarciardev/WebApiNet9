@@ -4,6 +4,7 @@ public class Curso:BaseEntity
 {
     public string? Titulo { get; set; }
     public string? Descripcion { get; set; }
+    public DateTime? FechaPblicacion { get; set; }
     // Navegación inversa para Calificaciones
     public ICollection<Calificacion>? Calificaciones { get; set; }
 
@@ -18,4 +19,7 @@ public class Curso:BaseEntity
 
     // Navegación inversa para CursoInstructores
     public ICollection<CursoInstructor>? CursoInstructores { get; set; }
+
+    // Navegación inversa para Photos
+    public ICollection<Photo>? Photos { get; set; }
 }
