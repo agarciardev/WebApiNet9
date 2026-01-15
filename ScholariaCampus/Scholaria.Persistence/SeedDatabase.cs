@@ -1,14 +1,118 @@
 using System.Collections.Frozen;
+using System.Security.Claims;
+using Bogus.Extensions.UnitedKingdom;
+using Microsoft.AspNetCore.Identity;
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Infrastructure;
 using Microsoft.Extensions.Logging;
 using Newtonsoft.Json;
 using Newtonsoft.Json.Linq;
 using Scholaria.Domain.Models;
 using Scholaria.Persistence.Configuration;
+using Scholaria.Persistence.Models;
 
 namespace Scholaria.Persistence;
 
 public static class SeedDatabase
 {
+     public static async Task SeedRolesUsersAsync(
+        UserManager<AppUser> userManager, 
+        RoleManager<IdentityRole> roleManager,
+        ILogger? logger,
+        CancellationToken cancellationToken
+        )
+    {
+       try
+       {
+         
+            //Validar que no existan usuarios
+            if (userManager.Users.Any()) return;
+
+                //Definir los usuarios y roles iniciales
+                var adminId = Guid.NewGuid().ToString();
+                var clientId = Guid.NewGuid().ToString();
+
+
+                //Definir los roles
+                var rolAdmin = new IdentityRole
+                {
+                    Id = adminId,
+                    Name = CustomRoles.ADMIN,
+                    NormalizedName = CustomRoles.ADMIN.ToUpperInvariant()
+                };
+
+                var rolCliente = new IdentityRole
+                {
+                    Id = clientId,
+                    Name = CustomRoles.CLIENTE,
+                    NormalizedName = CustomRoles.CLIENTE.ToUpperInvariant()
+                };
+
+            //Validar que no existan roles
+            if (! await roleManager.RoleExistsAsync(CustomRoles.ADMIN))
+            {
+                //Crear los roles
+                await roleManager.CreateAsync(rolAdmin);
+            }
+
+            if(!await roleManager.RoleExistsAsync(CustomRoles.CLIENTE))
+            {
+                await roleManager.CreateAsync(rolCliente);
+            }
+
+        
+            var userAdmin = new AppUser
+            {
+                UserName = "administrador",
+                Email = "aj.garciar89@gmail.com",
+                NombreCompleto = "Administrador del Sistema",
+            };
+
+            await userManager.CreateAsync(userAdmin, "Admin123$");
+
+            var userCliente = new AppUser
+            {
+                UserName = "cliente",
+                Email = "cliente@scholaria.com",
+                NombreCompleto = "Cliente del Sistema",
+            };
+
+            await userManager.CreateAsync(userCliente, "Cliente123$");
+
+            //Asignar roles a los usuarios
+            await userManager.AddToRoleAsync(userAdmin, CustomRoles.ADMIN);
+            await userManager.AddToRoleAsync(userCliente, CustomRoles.CLIENTE);
+
+            //Agregar a cada rol sus respectivos claims
+
+            await roleManager.AddClaimAsync(rolAdmin, new Claim(CustomClaims.POLICIES, PolicyMaster.CURSO_READ));
+            await roleManager.AddClaimAsync(rolAdmin, new Claim(CustomClaims.POLICIES, PolicyMaster.CURSO_CREATE));
+            await roleManager.AddClaimAsync(rolAdmin, new Claim(CustomClaims.POLICIES, PolicyMaster.CURSO_UPDATE));
+            await roleManager.AddClaimAsync(rolAdmin, new Claim(CustomClaims.POLICIES, PolicyMaster.CURSO_DELETE));
+            await roleManager.AddClaimAsync(rolAdmin, new Claim(CustomClaims.POLICIES, PolicyMaster.INSTRUCTOR_CREATE));
+            await roleManager.AddClaimAsync(rolAdmin, new Claim(CustomClaims.POLICIES, PolicyMaster.INSTRUCTOR_READ));
+            await roleManager.AddClaimAsync(rolAdmin, new Claim(CustomClaims.POLICIES   , PolicyMaster.INSTRUCTOR_UPDATE));
+            await roleManager.AddClaimAsync(rolAdmin, new Claim(CustomClaims.POLICIES, PolicyMaster.INSTRUCTOR_DELETE));
+            await roleManager.AddClaimAsync(rolAdmin, new Claim(CustomClaims.POLICIES, PolicyMaster.COMENTARIO_CREATE));
+            await roleManager.AddClaimAsync(rolAdmin, new Claim(CustomClaims.POLICIES, PolicyMaster.COMENTARIO_READ));
+            await roleManager.AddClaimAsync(rolAdmin, new Claim(CustomClaims.POLICIES, PolicyMaster.COMENTARIO_UPDATE));
+            await roleManager.AddClaimAsync(rolAdmin, new Claim(CustomClaims.POLICIES, PolicyMaster.COMENTARIO_DELETE));
+
+            //Claims para el rol de cliente
+            await roleManager.AddClaimAsync(rolCliente, new Claim(CustomClaims.POLICIES, PolicyMaster.CURSO_READ));
+            await roleManager.AddClaimAsync(rolCliente, new Claim(CustomClaims.POLICIES, PolicyMaster.INSTRUCTOR_READ));
+            await roleManager.AddClaimAsync(rolCliente, new Claim(CustomClaims.POLICIES, PolicyMaster.COMENTARIO_CREATE));
+            await roleManager.AddClaimAsync(rolCliente, new Claim(CustomClaims.POLICIES, PolicyMaster.COMENTARIO_READ));
+            await roleManager.AddClaimAsync(rolCliente, new Claim(CustomClaims.POLICIES, PolicyMaster.COMENTARIO_UPDATE));
+            await roleManager.AddClaimAsync(rolCliente, new Claim(CustomClaims.POLICIES, PolicyMaster.COMENTARIO_DELETE));
+
+       }
+       catch (Exception ex)
+       {
+            logger?.LogWarning(ex, "Falló el proceso de Identity seed.");
+       }
+    }
+
     public static async Task SeedPreciosAsync(
         ApplicationDbContext context, 
         ILogger? logger,
